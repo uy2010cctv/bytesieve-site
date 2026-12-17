@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ByteSieve: 4K Video Shrinker — Compress Videos &amp; Save Space</title>
+  <style>
+    :root {
+      --bg: #ECEEEB;
+      --plate: #F8F9F7;
+      --well: #E1E4E0;
+      --carbon: #131618;
+      --amber: #E08B22;
+      --crimson: #CF3D2E;
+      --emerald: #1C8A61;
+      --border: #C6CBC5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background-color: var(--bg);
+      color: var(--carbon);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 48px 24px 80px; }
+    .masthead {
+      display: flex; align-items: center; gap: 20px;
+      border-top: 4px solid var(--carbon);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0; margin-bottom: 34px; flex-wrap: wrap;
+    }
+    .masthead img {
+      width: 78px; height: 78px; border-radius: 18px;
+      box-shadow: 0 10px 24px rgba(19, 22, 24, 0.22);
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px; font-weight: 800; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--amber); margin-bottom: 6px;
+    }
+    h1 {
+      font-size: clamp(30px, 5vw, 44px);
+      font-weight: 800; letter-spacing: -0.02em;
+      line-height: 1.1; color: var(--carbon);
+    }
+    .lead { font-size: 18px; opacity: 0.85; max-width: 780px; margin: 16px 0 36px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 16px; margin-bottom: 40px;
+    }
+    .card {
+      background: var(--plate);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 8px 20px rgba(19, 22, 24, 0.05);
+    }
+    .card.emerald { border-top-color: var(--emerald); }
+    .card.crimson { border-top-color: var(--crimson); }
+    .idx {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px; font-weight: 800; color: var(--crimson);
+      display: block; margin-bottom: 8px; letter-spacing: 0.08em;
+    }
+    .card h3 { font-size: 18px; color: var(--carbon); margin-bottom: 8px; }
+    .card p { font-size: 14px; opacity: 0.84; }
+    .pricing {
+      background: var(--carbon);
+      color: #F4F6F4;
+      border: 2px solid var(--amber);
+      border-radius: 14px;
+      padding: 26px 28px;
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 24px; flex-wrap: wrap; margin-bottom: 44px;
+    }
+    .plans { display: flex; gap: 14px; flex-wrap: wrap; }
+    .plan-pill {
+      background: #1C2124; border: 1px solid #384147;
+      border-radius: 10px; padding: 12px 16px; min-width: 148px;
+    }
+    .plan-pill strong {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 20px; color: var(--amber); display: block;
+    }
+    .plan-pill span { font-size: 11px; opacity: 0.78; }
+    footer {
+      border-top: 1px solid var(--border); padding-top: 24px;
+      display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px;
+    }
+    footer a { color: var(--emerald); text-decoration: none; font-weight: 700; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <img src="assets/icon.png" alt="ByteSieve App Icon" />
+      <div>
+        <div class="eyebrow">100% On-Device · Hardware HEVC · iPhone &amp; iPad</div>
+        <h1>ByteSieve: 4K Video Shrinker</h1>
+      </div>
+    </header>
+
+    <p class="lead">Reclaim tens of gigabytes without deleting a single cherished memory. Engineered like a Swiss storage pressure gauge and analog film cutter — ByteSieve compresses bloated 4K videos via Apple Silicon HEVC, strips hidden Live Photo MOV clips, clusters burst duplicates offline with Apple Vision, and scrubs GPS EXIF metadata before you share.</p>
+
+    <section class="grid">
+      <div class="card">
+        <span class="idx">01 · HARDWARE HEVC</span>
+        <h3>4K Video Shrinker</h3>
+        <p>Scans your Photo Library largest-first and shrinks 4K/60fps videos by 45–82% locally across Archival 4K, Balanced 1080p, and Travel 720p presets while keeping original dates &amp; GPS.</p>
+      </div>
+      <div class="card emerald">
+        <span class="idx">02 · ZERO DELETION</span>
+        <h3>Live Photo Stripper</h3>
+        <p>Measures hidden 3-second paired MOV video bloat inside Live Photos and saves crisp full-resolution still images to free gigabytes without losing photos.</p>
+      </div>
+      <div class="card emerald">
+        <span class="idx">03 · APPLE VISION</span>
+        <h3>Burst Clusters &amp; Swipe</h3>
+        <p>On-device FeaturePrint clustering and sharpness scoring lock the sharpest shot per burst automatically. Review screenshots and duplicates month by month in a Safe Review Basket.</p>
+      </div>
+      <div class="card crimson">
+        <span class="idx">04 · IMAGEIO PRIVACY</span>
+        <h3>1-Tap GPS EXIF Scrubber</h3>
+        <p>Inspect embedded GPS latitude/longitude, altitude, camera model, and lens EXIF tags, then export a clean metadata-free copy before posting online.</p>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <div style="max-width: 500px;">
+        <div class="eyebrow">Skip Endless iCloud+ Tier Upgrades</div>
+        <h2 style="color: #FFFFFF; margin-bottom: 6px;">ByteSieve Pro</h2>
+        <p style="font-size: 14px; opacity: 0.84;">Free tier includes full storage audits, 1-tap 4K Calibration Benchmark, 2 free video compressions, 20 swipe/cluster reviews, and 5 EXIF scrubs. Upgrade for unlimited batch 4K HEVC compression, Live Photo stripping, Vision duplicate clustering, and EXIF scrubbing.</p>
+      </div>
+      <div class="plans">
+        <div class="plan-pill">
+          <strong>$29.99/yr</strong>
+          <span>3-day free trial</span>
+        </div>
+        <div class="plan-pill">
+          <strong>$69.99</strong>
+          <span>Lifetime one-time</span>
+        </div>
+        <div class="plan-pill">
+          <strong>$5.99/mo</strong>
+          <span>Flexible monthly</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="terms.html">Terms of Use</a>
+      <span style="opacity: 0.65;">© 2026 ByteSieve · Kris Fang</span>
+    </footer>
+  </div>
+</body>
+</html>
